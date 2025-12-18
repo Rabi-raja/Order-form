@@ -1,0 +1,149 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    background-color: azure;
+}
+.allproductsDis
+{
+    display: grid;
+    grid-template-columns: repeat(3,2fr);
+    /* flex-wrap: wrap; */
+    margin: 15rem;
+    margin-top: 0;
+    
+}
+
+
+
+.allproducts
+{
+    max-width: 100%;
+    border: 4px solid maroon;
+    border-radius: 2rem;
+    padding: 2rem 0;
+    color: black;
+    background-color: #ffffff;
+    height: 70vh;
+   display: flex;              
+    flex-direction: column;     
+    justify-content: space-between;
+    
+}
+.allproducts img{
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+}
+.allproducts h2
+{
+    font-size: 1.5rem;
+    padding: 1rem;
+    text-align: left;
+}
+.cartBtn
+{
+font-size: 1.5rem;
+padding: 1rem;
+width: 50%;
+  background: linear-gradient(
+    135deg,
+    #800000,   
+    #ff3333,  
+    #1a1a1a    
+  );
+color: white;
+border: 1px solid transparent;
+border-radius: 1rem;
+font-weight: bolder;
+margin: auto;
+margin-bottom: 1rem;
+
+
+}
+
+.itemslist
+{
+    width: 100%;
+    
+    /* background-color: rgb(125, 123, 123); */
+    border: 1px solid transparent;
+    border-radius: 1rem;
+   display: grid;
+  grid-template-columns: 1fr 3fr 1fr 1fr;
+  
+    padding: 2%;
+    margin: auto;
+   background-color: azure;
+    /* place-items: center; */
+   
+   
+   
+}
+.itemslist img
+{
+    width: 30%;
+}
+.itemslist p
+{
+max-width: 100%;
+font-size: 1.75rem;
+text-align: left !important;
+color: black;
+
+}
+.headings
+{
+ width: 100%;
+    text-align: left;
+    /* background-color: rgb(125, 123, 123); */
+    border: 1px solid transparent;
+    border-radius: 1rem;
+   display: grid;
+grid-template-columns: 1fr 3fr 1fr 1fr;
+    background: linear-gradient(
+    135deg,
+    #800000,   
+    #ff3333,  
+    #1a1a1a    
+  );
+    padding: 2%;
+    margin: auto;
+    /* place-items: center; */
+    font-size: 2rem;
+    font-weight: bolder;
+ 
+   color: white;
+   margin: 1rem 0;
+    /* background-color: black; */
+    
+  
+}
+.btn1
+{
+    width: 100%;
+    margin: 2rem;
+    margin-left: 5rem;
+}
+.minus, .plus
+{
+ width: 20%;
+ height: 5vh;
+  background: linear-gradient(
+    135deg,
+    #800000,   
+    #ff3333,  
+    #1a1a1a    
+  );
+ border: 1px solid transparent;
+ border-radius: 1rem;
+ color: white;
+ font-size: 2rem;
+ 
+}
+ 

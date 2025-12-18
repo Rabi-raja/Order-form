@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+background-color: azure;
+}
+
+.details
+{
+ max-width: 60%;
+ margin:auto;
+ border: 1px solid transparent;
+ border-radius: 1rem;
+ background-color: azure;
+ margin-top: 3rem;
+ height: 80vh;
+ display: flex;
+ flex-direction: row;
+ align-items: flex-start;
+ justify-content: center;
+ /* gap: 1rem; */
+ 
+
+}
+.details h1{
+  font-size: 3rem;
+  text-align: center;
+   margin-left: -10rem;
+   margin-bottom: 2rem;
+  
+ 
+  
+}
+.right
+{
+  flex: 60%;
+  width: 60%;
+  
+  margin-top: 5rem;
+  
+}
+.left{
+    flex: 40%;
+}
+.left img{
+  
+  margin-left: -15rem; 
+  height: 60vh;
+  max-width: 100%;
+  margin-top: 5rem;
+}
+
+label
+{
+font-size: 1.25rem;
+/* margin: 0.5rem 0.5rem; */
+ padding: 1rem 1rem 1rem 0; 
+width: 25%;
+text-align: left;
+/* width: 30%; */
+/* margin-left: -20rem; */
+
+}
+
+#fullname, #phoneno, #email, #houseno, #city, #postalcode, #country, #deliveryopt
+{
+  font-size: 1.25rem;
+  margin: 0.5rem 0.5rem;
+  width: 65%;
+  border: 1px solid black;
+  border-radius: 0.25rem;
+  height: 2.5rem;
+  padding: 0.5rem 0.5rem 0.5rem 0; 
+ 
+}
+.btn
+{
+  width: 30%;
+  height: 3.5rem;
+  display: block;
+  margin: 2rem auto;
+  margin-left: 10rem;
+  border: 1px solid transparent;
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  color: white;
+   background: #a0522d;
+background: linear-gradient(
+  0deg, 
+  rgba(160, 82, 45, 1) 18%,   /* Parcel Brown */
+  rgba(0, 0, 0, 1) 47%,       /* Black middle */
+  rgba(211, 211, 211, 1) 74%, /* Light Gray */
+  rgba(160, 82, 45, 1) 100%   /* Parcel Brown */
+);
+}
+.group
+{
+    max-width: 100%;
+    /* margin: 0.25rem auto; */
+    /* margin-left: 1rem; */
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+
+}
+
